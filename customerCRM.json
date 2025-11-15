@@ -1,0 +1,32 @@
+{
+  "task": "Basic Customer CRM",
+  "description": {
+    "content": "Simple app to store and manage basic customer details and interaction notes for small business owners.",
+    "elements": [
+      {
+        "name": "customerForm",
+        "type": "input fields for customer name, contact info, and notes",
+        "position": "top"
+      },
+      {
+        "name": "customerList",
+        "type": "list showing all customers with search and filter",
+        "position": "center"
+      }
+    ],
+    "functionality": [
+      "Add, update, and delete customer records",
+      "Search and filter customer list",
+      "Export customer data to CSV"
+    ]
+  },
+  "constraints": {
+    "tech_stack": {
+      "html": "Standard HTML5",
+      "css": "Tailwind CSSN",
+      "javascript": "Vanilla JavaScript"
+    },
+    "layout": "See attached Screenshot.png",
+    "guidelines": "See attached guidelines.md"
+  }
+}

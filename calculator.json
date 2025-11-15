@@ -1,0 +1,33 @@
+{
+  "task": "Create an online calculator app with normal and scientific modes",
+  "description": "content A webpage displaying a calculator with switch to toggle between normal and scientific mode",
+  "elements": [
+    {
+      "name": "modeSwitch",
+      "type": "toggle switch to change mode between normal and scientific",
+      "position": "top"
+    },
+    {
+      "name": "display",
+      "type": "text input display (read-only) to show input and result",
+      "position": "top center"
+    },
+    {
+      "name": "normalButtons",
+      "type": "grid of buttons for digits 0-9, decimal point, basic operations (+, -, *, /), clear, equal",
+      "position": "center",
+      "visibleInModes": ["normal", "scientific"]
+    },
+    {
+      "name": "scientificButtons",
+      "type": "additional buttons for scientific functions (sin, cos, tan, log, sqrt, power, pi, e)",
+      "position": "below normalButtons",
+      "visibleInModes": ["scientific"]
+    }
+  ],
+  "functionality": "User inputs numbers and operations via buttons. Mode switch toggles scientific functions visibility. Calculations performed in JavaScript, supporting both modes. Clear resets display. Equal evaluates expression. Scientific functions compute trig/log/power operations.",
+  "style": "Responsive",
+  "constraints": "techstack html Standard HTML5, css Tailwind CSSN, javascript Vanilla JavaScript",
+  "layout": "See attached Screenshot.png",
+  "guidelines": "See attached guidelines.md"
+}

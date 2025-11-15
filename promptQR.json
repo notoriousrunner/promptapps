@@ -1,0 +1,36 @@
+{
+  "task": "Create an online app to generate QR from text",
+  "description": {
+    "content": "A webpage displaying three elements: a textarea, a GENERATE button and output image with QR code",
+    "elements": [
+      {
+        "name": "input",
+        "type": "textarea", 
+        "maxlenght": 1000,
+        "position": "left"
+      },
+      {
+        "name": "generate",
+        "type": "button",        
+        "text":"GENERATE",
+        "position": "center"
+      },
+      {
+        "name": "output",
+        "type": "image",
+        "position": "right"
+      }
+    ],
+    "functionality": "user inserts whichever text in the input, clicks generate and get the image on output, image can be copied and downloaded",
+    "style": "Responsive"
+  },
+  "constraints": {
+    "tech_stack": {
+      "html": "Standard HTML5",
+      "css": "Tailwind CSS",
+      "javascript": "Vanilla JavaScript"
+    },
+    "layout": "See attached Screenshot.png",
+    "guidelines": "See attached guidelines.md"
+  }
+}

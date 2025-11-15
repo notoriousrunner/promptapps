@@ -1,0 +1,31 @@
+{
+  "task": "Create an online quick team feedback collector app",
+  "description": "content A webpage for fast collection and visualization of anonymous team feedback, with star rating and comment field",
+  "elements": [
+    {
+      "name": "feedbackForm",
+      "type": "central form with five-star rating, required, and a multiline comment field",
+      "position": "center"
+    },
+    {
+      "name": "submitButton",
+      "type": "button to submit feedback (adds locally to browser, no back end)",
+      "position": "right of feedbackForm"
+    },
+    {
+      "name": "resultsPanel",
+      "type": "panel displays all received feedback, with average star rating summary and list of comments. Average shown as horizontal bar chart using canvas",
+      "position": "bottom"
+    },
+    {
+      "name": "exportButton",
+      "type": "export data as .csv",
+      "position": "bottom right"
+    }
+  ],
+  "functionality": "User submits feedback, data saved locally, summary updated instantly, export available for HR or review. No login needed.",
+  "style": "Responsive",
+  "constraints": "techstack html Standard HTML5, css Tailwind CSSN, javascript Vanilla JavaScript",
+  "layout": "See attached Screenshot.png",
+  "guidelines": "See attached guidelines.md"
+}

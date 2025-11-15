@@ -1,0 +1,42 @@
+{
+  "task": "Create an online pomodoro timer app",
+  "description": {
+    "content": "A webpage displaying the below elements, from left to right ",
+    "elements": [
+      {
+        "name": "cycles",
+        "type": "four big checkboxes, initially greyed out, become ticked and green at every cycle", 
+        "position": "left"
+      },
+      {
+        "name": "pomodoro",
+        "type": "big draw of a tomato, surrounded by a circle, the circle is light green and proceeds to be greyed out in 25 minutes like a progress bar",
+        "position": "center"
+      },
+      {
+        "name": "controls",
+        "type": "big start/stop and reset buttons",
+        "position": "right"
+      }
+    ],
+    "functionality": ["initial condition: cycles and pomodoro are all greyed out",
+                      "when user presses start/stop button a 25 minute cycle start", 
+                      "the circle sorrounding the tomato gets all green and starts to be greyed out behaving as a progress bar ",
+                      "after 25 minutes the first checkbox becomes green, light and ticked",
+                      "after 5 minutes the pomodoro element start blinking",
+                      "when user presses Start/stop button another cycle start",
+                      "once all checkboxes in cycles alement are green, only reset is possible",
+                      "reset button start all the application from the beginning"
+                    ],
+    "style": "Responsive"
+  },
+  "constraints": {
+    "tech_stack": {
+      "html": "Standard HTML5",
+      "css": "Tailwind CSSN",
+      "javascript": "Vanilla JavaScript"
+    },
+    "layout": "See attached Screenshot.png",
+    "guidelines": "See attached guidelines.md"
+  }
+}

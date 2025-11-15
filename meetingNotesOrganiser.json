@@ -1,0 +1,41 @@
+{
+  "task": "Create an online meeting notes organizer app",
+  "description": "content A webpage for entering, searching, listing, deleting, and exporting meeting notes, organized by project tags",
+  "elements": [
+    {
+      "name": "notesList",
+      "type": "left side panel with a scrollable list of note titles, each with a delete button",
+      "position": "left"
+    },
+    {
+      "name": "notesArea",
+      "type": "central section with a large text editor, autosave every minute, supports markdown style formatting",
+      "position": "center"
+    },
+    {
+      "name": "tagsMenu",
+      "type": "right side panel with list of tags (project/client), click to filter notes by tag, add/remove tags",
+      "position": "right"
+    },
+    {
+      "name": "searchBox",
+      "type": "small bar for live search on note content, matches highlighted",
+      "position": "top"
+    },
+    {
+      "name": "exportButton",
+      "type": "button to export all notes in txt or json",
+      "position": "bottom right"
+    },
+    {
+      "name": "importButton",
+      "type": "button to load notes from uploaded txt or json file",
+      "position": "bottom left"
+    }
+  ],
+  "functionality": "User creates, edits, filters, searches, deletes notes, applies tags. Notes are saved in localStorage. Deleting removes notes from the list and storage. Filtering by tags updates the list dynamically.",
+  "style": "Responsive",
+  "constraints": "techstack html Standard HTML5, css Tailwind CSSN, javascript Vanilla JavaScript",
+  "layout": "See attached Screenshot.png",
+  "guidelines": "See attached guidelines.md"
+}

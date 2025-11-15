@@ -1,0 +1,43 @@
+{
+  "task": "Create a kanban board",
+  "description": {
+    "content": "A webpage displaying a big central board, divided in four setion ",
+    "elements": [
+      {
+        "name": "central board",
+        "type": "four areas composing a big square, with two axes: x-axis importance, y-axis urgency", 
+        "behavior": "right click on an area allows user to set background color via a palette, double click allows user to insert a note"
+      },
+      {
+        "name": "notes",
+        "type": "post-it shaped notes, where user can write his notes and set priority thru color",
+        "behavior": ["double-click on note: edit text inside", 
+                     "right-click on note: menu to set color via palette or delete the note",
+                     "click and drag on note:drag and drop in different areas"
+                    ]
+      },
+      {
+        "name": "export button",
+        "type": "export notes in json",
+        "position": "down right"
+      },
+       {
+        "name": "load button",
+        "type": "allows user to load notes from json file",
+        "position": "down rileftght"
+      }
+    ],
+    "functionality": ["user creates notes in the different areas of the board and drags between the four different areas"
+                    ],
+    "style": "Responsive"
+  },
+  "constraints": {
+    "tech_stack": {
+      "html": "Standard HTML5",
+      "css": "Tailwind CSSN",
+      "javascript": "Vanilla JavaScript"
+    },
+    "layout": "See attached Screenshot.png",
+    "guidelines": "See attached guidelines.md"
+  }
+}

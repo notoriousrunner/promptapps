@@ -1,0 +1,38 @@
+{
+  "task": "Appointment and Task Scheduler",
+  "description": {
+    "content": "A straightforward scheduling app to manage appointments and simple task lists.",
+    "elements": [
+      {
+        "name": "calendarView",
+        "type": "simple calendar with clickable dates for adding appointments/tasks",
+        "position": "top"
+      },
+      {
+        "name": "taskEntry",
+        "type": "input form for task description and appointment details",
+        "position": "center"
+      },
+      {
+        "name": "taskList",
+        "type": "list of scheduled appointments and tasks",
+        "position": "bottom"
+      }
+    ],
+    "functionality": [
+      "Add, edit, and delete appointments and tasks",
+      "View daily and weekly schedules",
+      "Simple reminders via browser notifications",
+      "Basic drag and drop to reorder tasks"
+    ]
+  },
+  "constraints": {
+    "tech_stack": {
+      "html": "Standard HTML5",
+      "css": "Tailwind CSSN",
+      "javascript": "Vanilla JavaScript"
+    },
+    "layout": "See attached Screenshot.png",
+    "guidelines": "See attached guidelines.md"
+  }
+}

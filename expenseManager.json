@@ -1,0 +1,43 @@
+{
+  "task": "Simple Expense Manager",
+  "description": {
+    "content": "A webpage for non-technical users to enter, view, and categorize business expenses easily.",
+    "elements": [
+      {
+        "name": "expenseEntry",
+        "type": "simple input fields for expense amount, date, category, tags, and description",
+        "position": "top"
+      },
+      {
+        "name": "expenseList",
+        "type": "list showing all entered expenses with sorting and filter options",
+        "position": "center"
+      },
+      {
+        "name": "summary",
+        "type": "section summarizing total expenses by category, tags and date range",
+        "position": "bottom"
+      },
+      {
+        "name": "exporter",
+        "type": "button to export data in csv format",
+        "position": "bottom"
+      }
+    ],
+    "functionality": [
+      "Add new expenses with basic validation",
+      "View and filter expense records",
+      "Calculate totals by category and date",
+      "Export expenses data as CSV"
+    ]
+  },
+  "constraints": {
+    "tech_stack": {
+      "html": "Standard HTML5",
+      "css": "Tailwind CSSN",
+      "javascript": "Vanilla JavaScript"
+    },
+    "layout": "See attached Screenshot.png",
+    "guidelines": "See attached guidelines.md"
+  }
+}
